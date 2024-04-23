@@ -25,3 +25,7 @@ The style we're going for is an intentionally corny take on pre-Columbian era Eu
 
 
 ## Game Team:
+### Programming
+Blane Grimes and Jeremiah Underwood
+### Engineering
+Eric Cunningham, Blake Emerson-Price and Jeremy Pena
