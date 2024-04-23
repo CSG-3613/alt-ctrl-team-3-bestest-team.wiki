@@ -1,7 +1,5 @@
 # Gamer time!
-We make cool castle game.
-
-We're calling it Gobemouche. 
+We're calling our game Gobemouche. 
 
 It's an adjective for a very clever game, look it up.
 
